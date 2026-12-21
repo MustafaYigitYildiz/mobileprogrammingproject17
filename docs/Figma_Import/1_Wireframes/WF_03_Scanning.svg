@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="800" viewBox="0 0 360 800"><title>WF Scanning inbox</title>
+<rect x="0" y="0" width="360" height="800" rx="0" fill="#FFFFFF"/>
+<text x="24" y="18" font-family="Inter" font-size="13" font-weight="600" fill="#212121">9:41</text>
+<path d="M300 15l5-6 5 6z" fill="#212121"/>
+<rect x="318" y="8" width="20" height="10" rx="3" fill="none" stroke="#212121" stroke-width="1.2"/>
+<rect x="320" y="10" width="13" height="6" rx="1.5" fill="#212121"/>
+<rect x="339" y="11" width="2" height="4" rx="1" fill="#212121"/>
+<text x="180" y="96" font-family="Inter" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">Scanning your inbox</text>
+<text x="180" y="122" font-family="Inter" font-size="14" font-weight="400" fill="#616161" text-anchor="middle">This usually takes less than a minute</text>
+<circle cx="180" cy="250" r="88" fill="none" stroke="#E0E0E0" stroke-width="16"/>
+<path d="M180 162A88 88 0 1 1 112.2 306.1" fill="none" stroke="#616161" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="260" font-family="Inter" font-size="40" font-weight="700" fill="#212121" text-anchor="middle">64%</text>
+<text x="180" y="286" font-family="Inter" font-size="13" font-weight="400" fill="#616161" text-anchor="middle">1,284 emails checked</text>
+<text x="24" y="386" font-family="Inter" font-size="12" font-weight="700" fill="#616161" letter-spacing="0.8">FOUND SO FAR · 9</text>
+<rect x="16" y="400" width="328" height="52" rx="14" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<rect x="28" y="410" width="32" height="32" rx="8.96" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M36 418L52 434M52 418L36 434" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="422" font-family="Inter" font-size="14" font-weight="600" fill="#212121">Netflix</text>
+<text x="72" y="440" font-family="Inter" font-size="12" font-weight="400" fill="#616161">Films · $15.49/mo</text>
+<circle cx="316" cy="426" r="12" fill="#EEEEEE"/>
+<g transform="translate(308 418) scale(0.6667)">
+<path d="M5 12l5 5 9-10" fill="none" stroke="#424242" stroke-width="3.30" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="16" y="460" width="328" height="52" rx="14" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<rect x="28" y="470" width="32" height="32" rx="8.96" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M36 478L52 494M52 478L36 494" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="482" font-family="Inter" font-size="14" font-weight="600" fill="#212121">Spotify Premium</text>
+<text x="72" y="500" font-family="Inter" font-size="12" font-weight="400" fill="#616161">Music · $10.99/mo</text>
+<circle cx="316" cy="486" r="12" fill="#EEEEEE"/>
+<g transform="translate(308 478) scale(0.6667)">
+<path d="M5 12l5 5 9-10" fill="none" stroke="#424242" stroke-width="3.30" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="16" y="520" width="328" height="52" rx="14" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<rect x="28" y="530" width="32" height="32" rx="8.96" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M36 538L52 554M52 538L36 554" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="542" font-family="Inter" font-size="14" font-weight="600" fill="#212121">Coursera Plus</text>
+<text x="72" y="560" font-family="Inter" font-size="12" font-weight="400" fill="#616161">Education · $59.00/mo</text>
+<circle cx="316" cy="546" r="12" fill="#EEEEEE"/>
+<g transform="translate(308 538) scale(0.6667)">
+<path d="M5 12l5 5 9-10" fill="none" stroke="#424242" stroke-width="3.30" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="16" y="580" width="328" height="52" rx="14" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<rect x="28" y="590" width="32" height="32" rx="8.96" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M36 598L52 614M52 598L36 614" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="602" font-family="Inter" font-size="14" font-weight="600" fill="#212121">Duolingo</text>
+<text x="72" y="620" font-family="Inter" font-size="12" font-weight="400" fill="#616161">Education · Free</text>
+<circle cx="316" cy="606" r="12" fill="#EEEEEE"/>
+<g transform="translate(308 598) scale(0.6667)">
+<path d="M5 12l5 5 9-10" fill="none" stroke="#424242" stroke-width="3.30" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="16" y="640" width="328" height="52" rx="14" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<rect x="28" y="650" width="32" height="32" rx="9" fill="#E0E0E0"/>
+<rect x="72" y="654" width="120" height="9" rx="4.5" fill="#E0E0E0"/>
+<rect x="72" y="671" width="80" height="8" rx="4" fill="#E0E0E0"/>
+<rect x="24" y="712" width="312" height="48" rx="24.0" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1.2"/>
+<text x="180.0" y="741.5" font-family="Inter" font-size="15" font-weight="600" fill="#616161" text-anchor="middle">Cancel scan</text>
+<rect x="130" y="784" width="100" height="4" rx="2" fill="#212121" opacity="0.85"/>
+</svg>

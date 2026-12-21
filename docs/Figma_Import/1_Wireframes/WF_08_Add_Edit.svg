@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="800" viewBox="0 0 360 800"><title>WF Add / edit subscription</title>
+<rect x="0" y="0" width="360" height="800" rx="0" fill="#FFFFFF"/>
+<text x="24" y="18" font-family="Inter" font-size="13" font-weight="600" fill="#212121">9:41</text>
+<path d="M300 15l5-6 5 6z" fill="#212121"/>
+<rect x="318" y="8" width="20" height="10" rx="3" fill="none" stroke="#212121" stroke-width="1.2"/>
+<rect x="320" y="10" width="13" height="6" rx="1.5" fill="#212121"/>
+<rect x="339" y="11" width="2" height="4" rx="1" fill="#212121"/>
+<g transform="translate(16 40) scale(1.0000)">
+<path d="M6 6l12 12" fill="none" stroke="#212121" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 6L6 18" fill="none" stroke="#212121" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="56" y="59" font-family="Inter" font-size="20" font-weight="600" fill="#212121">Add subscription</text>
+<text x="340" y="58" font-family="Inter" font-size="15" font-weight="700" fill="#616161" text-anchor="end">Save</text>
+<text x="18" y="100" font-family="Inter" font-size="12" font-weight="600" fill="#616161">Service name</text>
+<rect x="16" y="108" width="328" height="52" rx="12" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1.2"/>
+<text x="32" y="139.0" font-family="Inter" font-size="15" font-weight="500" fill="#212121">Spotify Premium</text>
+<text x="18" y="182" font-family="Inter" font-size="12" font-weight="600" fill="#616161">Price</text>
+<rect x="16" y="190" width="156" height="52" rx="12" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1.2"/>
+<text x="32" y="221.0" font-family="Inter" font-size="15" font-weight="500" fill="#212121">$10.99</text>
+<text x="190" y="182" font-family="Inter" font-size="12" font-weight="600" fill="#616161">Billing cycle</text>
+<rect x="188" y="190" width="156" height="52" rx="12" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1.2"/>
+<text x="204" y="221.0" font-family="Inter" font-size="15" font-weight="500" fill="#212121">Monthly</text>
+<g transform="translate(308 205.0) scale(0.9167)">
+<path d="M6 9l6 6 6-6" fill="none" stroke="#616161" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="18" y="264" font-family="Inter" font-size="12" font-weight="600" fill="#616161">Category</text>
+<rect x="16" y="276" width="87.01999999999998" height="32" rx="16.0" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<text x="59.50999999999999" y="296.5" font-family="Inter" font-size="13" font-weight="500" fill="#616161" text-anchor="middle">Education</text>
+<rect x="111.01999999999998" y="276" width="68.82" height="32" rx="16.0" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<text x="145.42999999999998" y="296.5" font-family="Inter" font-size="13" font-weight="500" fill="#616161" text-anchor="middle">Sports</text>
+<rect x="187.83999999999997" y="276" width="61.93000000000001" height="32" rx="16.0" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<text x="218.80499999999998" y="296.5" font-family="Inter" font-size="13" font-weight="500" fill="#616161" text-anchor="middle">Films</text>
+<rect x="257.77" y="276" width="64.01" height="32" rx="16.0" fill="#EEEEEE" stroke="#616161" stroke-width="1.2"/>
+<text x="289.775" y="296.5" font-family="Inter" font-size="13" font-weight="600" fill="#212121" text-anchor="middle">Music</text>
+<rect x="16" y="316" width="72.32999999999998" height="32" rx="16.0" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<text x="52.16499999999999" y="336.5" font-family="Inter" font-size="13" font-weight="500" fill="#616161" text-anchor="middle">Gaming</text>
+<rect x="96.32999999999998" y="316" width="101.96999999999998" height="32" rx="16.0" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<text x="147.31499999999997" y="336.5" font-family="Inter" font-size="13" font-weight="500" fill="#616161" text-anchor="middle">Productivity</text>
+<rect x="206.29999999999995" y="316" width="65.18" height="32" rx="16.0" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<text x="238.88999999999996" y="336.5" font-family="Inter" font-size="13" font-weight="500" fill="#616161" text-anchor="middle">+ New</text>
+<text x="18" y="372" font-family="Inter" font-size="12" font-weight="600" fill="#616161">Next renewal date</text>
+<rect x="16" y="380" width="328" height="52" rx="12" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1.2"/>
+<text x="32" y="411.0" font-family="Inter" font-size="15" font-weight="500" fill="#212121">Nov 21, 2026</text>
+<g transform="translate(308 395.0) scale(0.9167)">
+<path d="M5 6h14a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1z" fill="none" stroke="#616161" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 10h16" fill="none" stroke="#616161" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 3v5" fill="none" stroke="#616161" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 3v5" fill="none" stroke="#616161" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="16" y="452" width="328" height="112" rx="16" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<text x="32" y="482" font-family="Inter" font-size="14" font-weight="600" fill="#212121">This is a free plan</text>
+<text x="32" y="500" font-family="Inter" font-size="12" font-weight="400" fill="#616161">Hide price, keep it in your list</text>
+<rect x="284" y="474" width="44" height="24" rx="12" fill="#E0E0E0"/>
+<circle cx="296" cy="486" r="9" fill="#FFFFFF"/>
+<rect x="32" y="507.5" width="296" height="1" rx="0" fill="#9E9E9E"/>
+<text x="32" y="534" font-family="Inter" font-size="14" font-weight="600" fill="#212121">Renewal reminder</text>
+<text x="32" y="552" font-family="Inter" font-size="12" font-weight="600" fill="#616161">2 days before</text>
+<rect x="284" y="526" width="44" height="24" rx="12" fill="#616161"/>
+<circle cx="316" cy="538" r="9" fill="#FFFFFF"/>
+<text x="18" y="584" font-family="Inter" font-size="12" font-weight="600" fill="#616161">Notes (optional)</text>
+<rect x="16" y="592" width="328" height="52" rx="12" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1.2"/>
+<text x="32" y="623.0" font-family="Inter" font-size="15" font-weight="400" fill="#757575">e.g. Family plan shared with 3 people</text>
+<rect x="24" y="700" width="312" height="54" rx="27.0" fill="#616161"/>
+<text x="180.0" y="733.0" font-family="Inter" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Save subscription</text>
+<rect x="130" y="784" width="100" height="4" rx="2" fill="#212121" opacity="0.85"/>
+</svg>

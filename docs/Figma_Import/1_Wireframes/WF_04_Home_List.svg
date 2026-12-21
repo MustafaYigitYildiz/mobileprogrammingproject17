@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="800" viewBox="0 0 360 800"><title>WF Home: list view</title>
+<rect x="0" y="0" width="360" height="800" rx="0" fill="#FFFFFF"/>
+<text x="24" y="18" font-family="Inter" font-size="13" font-weight="600" fill="#212121">9:41</text>
+<path d="M300 15l5-6 5 6z" fill="#212121"/>
+<rect x="318" y="8" width="20" height="10" rx="3" fill="none" stroke="#212121" stroke-width="1.2"/>
+<rect x="320" y="10" width="13" height="6" rx="1.5" fill="#212121"/>
+<rect x="339" y="11" width="2" height="4" rx="1" fill="#212121"/>
+<text x="20" y="64" font-family="Inter" font-size="24" font-weight="700" fill="#212121">Subscriptions</text>
+<g transform="translate(276 42) scale(1.0000)">
+<path d="M4.5 11a6.5 6.5 0 1 0 13.0 0a6.5 6.5 0 1 0 -13.0 0" fill="none" stroke="#212121" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 16l4.5 4.5" fill="none" stroke="#212121" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(318 42) scale(1.0000)">
+<path d="M9 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" fill="none" stroke="#212121" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.5 12a7.5 7.5 0 1 0 15.0 0a7.5 7.5 0 1 0 -15.0 0" fill="none" stroke="#212121" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 1.8v2.7M12 19.5v2.7M1.8 12h2.7M19.5 12h2.7M4.8 4.8l1.9 1.9M17.3 17.3l1.9 1.9M4.8 19.2l1.9-1.9M17.3 6.7l1.9-1.9" fill="none" stroke="#212121" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="16" y="88" width="328" height="112" rx="20" fill="#EEEEEE" stroke="#9E9E9E" stroke-width="1"/>
+<text x="36" y="118" font-family="Inter" font-size="13" font-weight="500" fill="#212121" opacity="0.85">Monthly spend</text>
+<text x="36" y="158" font-family="Inter" font-size="34" font-weight="700" fill="#212121">$142.46</text>
+<text x="36" y="184" font-family="Inter" font-size="12" font-weight="500" fill="#212121" opacity="0.85">10 paid · 3 free · 2 renew this week</text>
+<g transform="translate(304 108) scale(0.9167)">
+<path d="M6 17h12l-1.5-2.2V11a4.5 4.5 0 0 0-9 0v3.8z" fill="none" stroke="#212121" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 20h4" fill="none" stroke="#212121" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="16" y="214" width="328" height="44" rx="22" fill="#EEEEEE"/>
+<rect x="20" y="218" width="158" height="36" rx="18" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<g transform="translate(73.47 226) scale(0.8333)">
+<path d="M9 7h11" fill="none" stroke="#212121" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 12h11" fill="none" stroke="#212121" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 17h11" fill="none" stroke="#212121" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.5 7h.01" fill="none" stroke="#212121" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.5 12h.01" fill="none" stroke="#212121" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.5 17h.01" fill="none" stroke="#212121" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="99.47" y="241" font-family="Inter" font-size="14" font-weight="600" fill="#212121">List</text>
+<g transform="translate(212.37 226) scale(0.8333)">
+<path d="M4 4h7v7H4z" fill="none" stroke="#616161" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13 4h7v7h-7z" fill="none" stroke="#616161" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 13h7v7H4z" fill="none" stroke="#616161" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13 13h7v7h-7z" fill="none" stroke="#616161" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="238.37" y="241" font-family="Inter" font-size="14" font-weight="500" fill="#616161">Categories</text>
+<rect x="16" y="272" width="60.24" height="32" rx="16.0" fill="#EEEEEE" stroke="#616161" stroke-width="1.2"/>
+<text x="46.120000000000005" y="292.5" font-family="Inter" font-size="13" font-weight="600" fill="#212121" text-anchor="middle">All 13</text>
+<rect x="84.24000000000001" y="272" width="54.519999999999996" height="32" rx="16.0" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<text x="111.5" y="292.5" font-family="Inter" font-size="13" font-weight="500" fill="#616161" text-anchor="middle">Paid</text>
+<rect x="146.76" y="272" width="57.769999999999996" height="32" rx="16.0" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<text x="175.64499999999998" y="292.5" font-family="Inter" font-size="13" font-weight="500" fill="#616161" text-anchor="middle">Free</text>
+<rect x="212.52999999999997" y="272" width="119.12999999999998" height="32" rx="16.0" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<text x="272.09499999999997" y="292.5" font-family="Inter" font-size="13" font-weight="500" fill="#616161" text-anchor="middle">Renewing soon</text>
+<g transform="translate(18 318) scale(0.6667)">
+<path d="M7 4v16" fill="none" stroke="#616161" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 16l4 4 4-4" fill="none" stroke="#616161" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17 20V4" fill="none" stroke="#616161" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13 8l4-4 4 4" fill="none" stroke="#616161" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="40" y="331" font-family="Inter" font-size="12" font-weight="500" fill="#616161">Sorted by next renewal</text>
+<rect x="16" y="344" width="328" height="72" rx="16" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<rect x="28" y="358" width="44" height="44" rx="12.32" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M36 366L64 394M64 366L36 394" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="84" y="375" font-family="Inter" font-size="15" font-weight="600" fill="#212121">Netflix</text>
+<circle cx="88" cy="393.5" r="4" fill="#BDBDBD"/>
+<text x="97" y="398" font-family="Inter" font-size="12" font-weight="500" fill="#616161">Films</text>
+<text x="133.32" y="398" font-family="Inter" font-size="12" font-weight="600" fill="#424242">· Renews in 2 days</text>
+<text x="332" y="377" font-family="Inter" font-size="15" font-weight="700" fill="#212121" text-anchor="end">$15.49</text>
+<text x="332" y="397" font-family="Inter" font-size="12" font-weight="400" fill="#757575" text-anchor="end">/ month</text>
+<rect x="16" y="424" width="328" height="72" rx="16" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<rect x="28" y="438" width="44" height="44" rx="12.32" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M36 446L64 474M64 446L36 474" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="84" y="455" font-family="Inter" font-size="15" font-weight="600" fill="#212121">Spotify Premium</text>
+<circle cx="88" cy="473.5" r="4" fill="#BDBDBD"/>
+<text x="97" y="478" font-family="Inter" font-size="12" font-weight="500" fill="#616161">Music</text>
+<text x="135.24" y="478" font-family="Inter" font-size="12" font-weight="400" fill="#757575">· Renews Nov 21</text>
+<text x="332" y="457" font-family="Inter" font-size="15" font-weight="700" fill="#212121" text-anchor="end">$10.99</text>
+<text x="332" y="477" font-family="Inter" font-size="12" font-weight="400" fill="#757575" text-anchor="end">/ month</text>
+<rect x="16" y="504" width="328" height="72" rx="16" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<rect x="28" y="518" width="44" height="44" rx="12.32" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M36 526L64 554M64 526L36 554" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="84" y="535" font-family="Inter" font-size="15" font-weight="600" fill="#212121">Xbox Game Pass</text>
+<circle cx="88" cy="553.5" r="4" fill="#BDBDBD"/>
+<text x="97" y="558" font-family="Inter" font-size="12" font-weight="500" fill="#616161">Gaming</text>
+<text x="142.92" y="558" font-family="Inter" font-size="12" font-weight="400" fill="#757575">· Renews Nov 28</text>
+<text x="332" y="537" font-family="Inter" font-size="15" font-weight="700" fill="#212121" text-anchor="end">$16.99</text>
+<text x="332" y="557" font-family="Inter" font-size="12" font-weight="400" fill="#757575" text-anchor="end">/ month</text>
+<rect x="16" y="584" width="328" height="72" rx="16" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<rect x="28" y="598" width="44" height="44" rx="12.32" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M36 606L64 634M64 606L36 634" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="84" y="615" font-family="Inter" font-size="15" font-weight="600" fill="#212121">Coursera Plus</text>
+<circle cx="88" cy="633.5" r="4" fill="#BDBDBD"/>
+<text x="97" y="638" font-family="Inter" font-size="12" font-weight="500" fill="#616161">Education</text>
+<text x="156.48" y="638" font-family="Inter" font-size="12" font-weight="400" fill="#757575">· Renews Dec 1</text>
+<text x="332" y="617" font-family="Inter" font-size="15" font-weight="700" fill="#212121" text-anchor="end">$59.00</text>
+<text x="332" y="637" font-family="Inter" font-size="12" font-weight="400" fill="#757575" text-anchor="end">/ month</text>
+<rect x="16" y="664" width="328" height="72" rx="16" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<rect x="28" y="678" width="44" height="44" rx="12.32" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M36 686L64 714M64 686L36 714" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="84" y="695" font-family="Inter" font-size="15" font-weight="600" fill="#212121">Duolingo</text>
+<circle cx="88" cy="713.5" r="4" fill="#BDBDBD"/>
+<text x="97" y="718" font-family="Inter" font-size="12" font-weight="500" fill="#616161">Education</text>
+<text x="156.48" y="718" font-family="Inter" font-size="12" font-weight="400" fill="#757575">· Free plan</text>
+<rect x="284.52" y="688" width="47.480000000000004" height="24" rx="12" fill="#EEEEEE"/>
+<text x="308.26" y="704" font-family="Inter" font-size="12" font-weight="600" fill="#424242" text-anchor="middle">Free</text>
+<rect x="288" y="716" width="56" height="56" rx="18" fill="#616161"/>
+<g transform="translate(304 732) scale(1.0000)">
+<path d="M12 5v14" fill="none" stroke="#FFFFFF" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5 12h14" fill="none" stroke="#FFFFFF" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="130" y="784" width="100" height="4" rx="2" fill="#212121" opacity="0.85"/>
+</svg>

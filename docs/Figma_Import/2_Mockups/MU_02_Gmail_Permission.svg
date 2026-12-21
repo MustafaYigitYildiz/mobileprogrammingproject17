@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="800" viewBox="0 0 360 800"><title>Gmail permission</title>
+<rect x="0" y="0" width="360" height="800" rx="0" fill="#F8FAFC"/>
+<text x="24" y="18" font-family="Inter" font-size="13" font-weight="600" fill="#0F172A">9:41</text>
+<path d="M300 15l5-6 5 6z" fill="#0F172A"/>
+<rect x="318" y="8" width="20" height="10" rx="3" fill="none" stroke="#0F172A" stroke-width="1.2"/>
+<rect x="320" y="10" width="13" height="6" rx="1.5" fill="#0F172A"/>
+<rect x="339" y="11" width="2" height="4" rx="1" fill="#0F172A"/>
+<g transform="translate(16 40) scale(1.0000)">
+<path d="M20 12H5" fill="none" stroke="#0F172A" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11 5l-7 7 7 7" fill="none" stroke="#0F172A" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<circle cx="180" cy="132" r="38" fill="#EEF2FF"/>
+<g transform="translate(162 114) scale(1.5000)">
+<path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z" fill="none" stroke="#4F46E5" stroke-width="1.47" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 12l2 2 4-4" fill="none" stroke="#4F46E5" stroke-width="1.47" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="180" y="206" font-family="Inter" font-size="23" font-weight="700" fill="#0F172A" text-anchor="middle">SubTrack needs read-only</text>
+<text x="180" y="236" font-family="Inter" font-size="23" font-weight="700" fill="#0F172A" text-anchor="middle">access to your Gmail</text>
+<text x="180" y="268" font-family="Inter" font-size="14" font-weight="400" fill="#475569" text-anchor="middle">We only look for billing and receipt emails</text>
+<text x="180" y="288" font-family="Inter" font-size="14" font-weight="400" fill="#475569" text-anchor="middle">to build your subscription list.</text>
+<rect x="16" y="318" width="328" height="80" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<circle cx="52" cy="358" r="20" fill="#EEF2FF"/>
+<g transform="translate(41 347) scale(0.9167)">
+<path d="M5 6h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z" fill="none" stroke="#4F46E5" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 8l9 6 9-6" fill="none" stroke="#4F46E5" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="86" y="346" font-family="Inter" font-size="15" font-weight="600" fill="#0F172A">What we read</text>
+<text x="86" y="366" font-family="Inter" font-size="13" font-weight="400" fill="#475569">Receipts, invoices and renewal</text>
+<text x="86" y="384" font-family="Inter" font-size="13" font-weight="400" fill="#475569">notices from paid services.</text>
+<rect x="16" y="410" width="328" height="80" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<circle cx="52" cy="450" r="20" fill="#FEE2E2"/>
+<g transform="translate(41 439) scale(0.9167)">
+<path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" fill="none" stroke="#DC2626" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 9l6 6" fill="none" stroke="#DC2626" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 9l-6 6" fill="none" stroke="#DC2626" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="86" y="438" font-family="Inter" font-size="15" font-weight="600" fill="#0F172A">What we never do</text>
+<text x="86" y="458" font-family="Inter" font-size="13" font-weight="400" fill="#475569">Read personal chats, send, delete</text>
+<text x="86" y="476" font-family="Inter" font-size="13" font-weight="400" fill="#475569">or change any of your emails.</text>
+<rect x="16" y="502" width="328" height="80" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<circle cx="52" cy="542" r="20" fill="#CCFBF1"/>
+<g transform="translate(41 531) scale(0.9167)">
+<path d="M8 3h8a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" fill="none" stroke="#0F766E" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11 18h2" fill="none" stroke="#0F766E" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="86" y="530" font-family="Inter" font-size="15" font-weight="600" fill="#0F172A">Where your data stays</text>
+<text x="86" y="550" font-family="Inter" font-size="13" font-weight="400" fill="#475569">On this phone. Revoke access</text>
+<text x="86" y="568" font-family="Inter" font-size="13" font-weight="400" fill="#475569">any time in your Google Account.</text>
+<rect x="24" y="616" width="312" height="54" rx="27.0" fill="#4F46E5"/>
+<text x="180.0" y="649.0" font-family="Inter" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Allow Gmail access</text>
+<text x="180" y="712" font-family="Inter" font-size="15" font-weight="600" fill="#4F46E5" text-anchor="middle">Not now, add manually</text>
+<text x="180" y="750" font-family="Inter" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">Scope: gmail.readonly · You can revoke it later</text>
+<rect x="130" y="784" width="100" height="4" rx="2" fill="#0F172A" opacity="0.85"/>
+</svg>

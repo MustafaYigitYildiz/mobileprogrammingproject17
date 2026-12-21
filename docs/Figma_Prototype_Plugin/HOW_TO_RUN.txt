@@ -1,0 +1,38 @@
+SubTrack Prototype Builder: makes your Figma prototype clickable in one click
+================================================================================
+
+What it does
+- Finds the 10 SubTrack screens (MU_01 ... MU_10) on your page called "Prototype".
+- Adds invisible tap areas ("hs-..." layers) on every button/card.
+- Links them with animations: slide in, move up/down, dissolve, Smart animate
+  on the List/Categories toggle, Back on all back arrows, and an automatic
+  2.5-second jump from "Scanning" to "Home".
+- Makes "Welcome" the first screen.
+You can run it again at any time; it replaces its own links and tap areas.
+Undo with Ctrl + Z if you don't like the result.
+
+Steps (about 5 minutes)
+1. Plugins you write yourself only run in the Figma DESKTOP app (free).
+   Download it from figma.com/downloads, install it and log in with the same
+   Google account.
+2. Open your SubTrack file in the desktop app.
+   Check that the 10 coloured screens are on the page named "Prototype".
+3. Click the Figma menu (the Figma logo / ☰ at the top left)
+   -> Plugins -> Development -> Import plugin from manifest...
+   and choose the file manifest.json in this folder.
+4. Open the same menu -> Plugins -> Development -> SubTrack Prototype Builder.
+   After a second a message appears at the bottom:
+   "SubTrack prototype ready: 26 links on 10 screens."
+5. Optional: click an empty part of the canvas -> right panel -> Prototype tab
+   -> Device -> choose an Android phone.
+6. Click the Present (play) button at the top right and click through the app.
+
+Check once
+Click any "hs-" layer, then open the Prototype tab. The animation should say
+"300ms". If it says 0ms or something very large, the animation speed unit is
+different in your Figma version. Tell Claude, and it will change one number.
+
+If the message says "Missing screens"
+That screen isn't on the "Prototype" page, or it was renamed and its text
+changed. Drag the missing MU_ file onto the Prototype page and run the plugin
+again.

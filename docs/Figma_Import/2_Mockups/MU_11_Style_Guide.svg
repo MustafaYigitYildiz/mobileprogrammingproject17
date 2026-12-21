@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080"><title>SubTrack style guide</title>
+<rect x="0" y="0" width="1440" height="1080" rx="0" fill="#FFFFFF"/>
+<text x="64" y="90" font-family="Inter" font-size="40" font-weight="700" fill="#0F172A">SubTrack · Style guide</text>
+<text x="64" y="126" font-family="Inter" font-size="18" font-weight="400" fill="#475569">Material 3 based · Inter typeface · 8 pt grid · 16 px screen margins</text>
+<text x="64" y="190" font-family="Inter" font-size="14" font-weight="700" fill="#475569" letter-spacing="1">COLOUR</text>
+<rect x="64" y="210" width="96" height="96" rx="16" fill="#4F46E5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="176" y="244" font-family="Inter" font-size="16" font-weight="600" fill="#0F172A">Primary</text>
+<text x="176" y="268" font-family="Inter" font-size="14" font-weight="500" fill="#475569">#4F46E5</text>
+<text x="176" y="290" font-family="Inter" font-size="13" font-weight="400" fill="#64748B">Buttons, links, selected</text>
+<rect x="394" y="210" width="96" height="96" rx="16" fill="#3730A3" stroke="#E2E8F0" stroke-width="1"/>
+<text x="506" y="244" font-family="Inter" font-size="16" font-weight="600" fill="#0F172A">Primary dark</text>
+<text x="506" y="268" font-family="Inter" font-size="14" font-weight="500" fill="#475569">#3730A3</text>
+<text x="506" y="290" font-family="Inter" font-size="13" font-weight="400" fill="#64748B">Text on light primary</text>
+<rect x="724" y="210" width="96" height="96" rx="16" fill="#EEF2FF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="836" y="244" font-family="Inter" font-size="16" font-weight="600" fill="#0F172A">Primary light</text>
+<text x="836" y="268" font-family="Inter" font-size="14" font-weight="500" fill="#475569">#EEF2FF</text>
+<text x="836" y="290" font-family="Inter" font-size="13" font-weight="400" fill="#64748B">Selected chips, tints</text>
+<rect x="1054" y="210" width="96" height="96" rx="16" fill="#0F172A" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1166" y="244" font-family="Inter" font-size="16" font-weight="600" fill="#0F172A">Text</text>
+<text x="1166" y="268" font-family="Inter" font-size="14" font-weight="500" fill="#475569">#0F172A</text>
+<text x="1166" y="290" font-family="Inter" font-size="13" font-weight="400" fill="#64748B">Headings, body</text>
+<rect x="64" y="340" width="96" height="96" rx="16" fill="#475569" stroke="#E2E8F0" stroke-width="1"/>
+<text x="176" y="374" font-family="Inter" font-size="16" font-weight="600" fill="#0F172A">Text secondary</text>
+<text x="176" y="398" font-family="Inter" font-size="14" font-weight="500" fill="#475569">#475569</text>
+<text x="176" y="420" font-family="Inter" font-size="13" font-weight="400" fill="#64748B">Captions, meta</text>
+<rect x="394" y="340" width="96" height="96" rx="16" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="506" y="374" font-family="Inter" font-size="16" font-weight="600" fill="#0F172A">Background</text>
+<text x="506" y="398" font-family="Inter" font-size="14" font-weight="500" fill="#475569">#F8FAFC</text>
+<text x="506" y="420" font-family="Inter" font-size="13" font-weight="400" fill="#64748B">Screen background</text>
+<rect x="724" y="340" width="96" height="96" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="836" y="374" font-family="Inter" font-size="16" font-weight="600" fill="#0F172A">Surface</text>
+<text x="836" y="398" font-family="Inter" font-size="14" font-weight="500" fill="#475569">#FFFFFF</text>
+<text x="836" y="420" font-family="Inter" font-size="13" font-weight="400" fill="#64748B">Cards</text>
+<rect x="1054" y="340" width="96" height="96" rx="16" fill="#E2E8F0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1166" y="374" font-family="Inter" font-size="16" font-weight="600" fill="#0F172A">Border</text>
+<text x="1166" y="398" font-family="Inter" font-size="14" font-weight="500" fill="#475569">#E2E8F0</text>
+<text x="1166" y="420" font-family="Inter" font-size="13" font-weight="400" fill="#64748B">Dividers, outlines</text>
+<text x="64" y="500" font-family="Inter" font-size="14" font-weight="700" fill="#475569" letter-spacing="1">STATUS</text>
+<rect x="64" y="518" width="66.35" height="34" rx="17" fill="#CCFBF1"/>
+<text x="97.175" y="540" font-family="Inter" font-size="15" font-weight="600" fill="#0F766E" text-anchor="middle">Free</text>
+<text x="64" y="576" font-family="Inter" font-size="12" font-weight="400" fill="#64748B">#0F766E on #CCFBF1</text>
+<rect x="264" y="518" width="124.39999999999999" height="34" rx="17" fill="#FEF3C7"/>
+<text x="326.2" y="540" font-family="Inter" font-size="15" font-weight="600" fill="#B45309" text-anchor="middle">Renews soon</text>
+<text x="264" y="576" font-family="Inter" font-size="12" font-weight="400" fill="#64748B">#B45309 on #FEF3C7</text>
+<rect x="464" y="518" width="138.34999999999997" height="34" rx="17" fill="#FEE2E2"/>
+<text x="533.175" y="540" font-family="Inter" font-size="15" font-weight="600" fill="#DC2626" text-anchor="middle">Cancel / delete</text>
+<text x="464" y="576" font-family="Inter" font-size="12" font-weight="400" fill="#64748B">#DC2626 on #FEE2E2</text>
+<text x="700" y="500" font-family="Inter" font-size="14" font-weight="700" fill="#475569" letter-spacing="1">CATEGORIES</text>
+<rect x="700" y="518" width="40" height="40" rx="12" fill="#2563EB"/>
+<g transform="translate(710 528) scale(0.8333)">
+<path d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4z" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="754" y="536" font-family="Inter" font-size="15" font-weight="600" fill="#0F172A">Education</text>
+<text x="754" y="554" font-family="Inter" font-size="12" font-weight="400" fill="#64748B">#2563EB</text>
+<rect x="930" y="518" width="40" height="40" rx="12" fill="#9333EA"/>
+<g transform="translate(940 528) scale(0.8333)">
+<path d="M4 5h16v14H4z" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 5v14" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 5v14" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 9h4" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 15h4" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 9h4" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 15h4" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="984" y="536" font-family="Inter" font-size="15" font-weight="600" fill="#0F172A">Films</text>
+<text x="984" y="554" font-family="Inter" font-size="12" font-weight="400" fill="#64748B">#9333EA</text>
+<rect x="1160" y="518" width="40" height="40" rx="12" fill="#EA580C"/>
+<g transform="translate(1170 528) scale(0.8333)">
+<path d="M7 8h10a4 4 0 0 1 4 4v1a4 4 0 0 1-7 2.6h-4A4 4 0 0 1 3 13v-1a4 4 0 0 1 4-4z" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 11v3" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6.5 12.5h3" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15.5 12h.01" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17.5 14h.01" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="1214" y="536" font-family="Inter" font-size="15" font-weight="600" fill="#0F172A">Gaming</text>
+<text x="1214" y="554" font-family="Inter" font-size="12" font-weight="400" fill="#64748B">#EA580C</text>
+<rect x="700" y="582" width="40" height="40" rx="12" fill="#DB2777"/>
+<g transform="translate(710 592) scale(0.8333)">
+<path d="M9 18V6l10-2v12" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.0 18a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14.0 16a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="754" y="600" font-family="Inter" font-size="15" font-weight="600" fill="#0F172A">Music</text>
+<text x="754" y="618" font-family="Inter" font-size="12" font-weight="400" fill="#64748B">#DB2777</text>
+<rect x="930" y="582" width="40" height="40" rx="12" fill="#16A34A"/>
+<g transform="translate(940 592) scale(0.8333)">
+<path d="M3.5 12a8.5 8.5 0 1 0 17.0 0a8.5 8.5 0 1 0 -17.0 0" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 3.5c-3 3-3 14 0 17" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.5 12h17" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="984" y="600" font-family="Inter" font-size="15" font-weight="600" fill="#0F172A">Sports</text>
+<text x="984" y="618" font-family="Inter" font-size="12" font-weight="400" fill="#64748B">#16A34A</text>
+<rect x="1160" y="582" width="40" height="40" rx="12" fill="#0891B2"/>
+<g transform="translate(1170 592) scale(0.8333)">
+<path d="M10 7h10" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 12h10" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 17h10" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 7l1.5 1.5L8 6" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 12l1.5 1.5L8 11" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 17l1.5 1.5L8 16" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="1214" y="600" font-family="Inter" font-size="15" font-weight="600" fill="#0F172A">Productivity</text>
+<text x="1214" y="618" font-family="Inter" font-size="12" font-weight="400" fill="#64748B">#0891B2</text>
+<text x="64" y="680" font-family="Inter" font-size="14" font-weight="700" fill="#475569" letter-spacing="1">TYPE SCALE (Inter)</text>
+<text x="64" y="732.8" font-family="Inter" font-size="32" font-weight="700" fill="#0F172A">Display · 32 / Bold</text>
+<text x="64" y="787.6" font-family="Inter" font-size="24" font-weight="700" fill="#0F172A">Headline · 24 / Bold</text>
+<text x="64" y="836.0" font-family="Inter" font-size="20" font-weight="600" fill="#0F172A">Title · 20 / SemiBold</text>
+<text x="64" y="880.4" font-family="Inter" font-size="16" font-weight="600" fill="#0F172A">Body large · 15–16 / SemiBold</text>
+<text x="64" y="921.6" font-family="Inter" font-size="14" font-weight="400" fill="#0F172A">Body · 14 / Regular</text>
+<text x="64" y="960.8" font-family="Inter" font-size="12" font-weight="500" fill="#0F172A">Label · 12 / Medium</text>
+<text x="700" y="680" font-family="Inter" font-size="14" font-weight="700" fill="#475569" letter-spacing="1">COMPONENTS</text>
+<g transform="translate(700 700)">
+<rect x="0" y="0" width="260" height="52" rx="26.0" fill="#4F46E5"/>
+<text x="130.0" y="32.0" font-family="Inter" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Primary button</text>
+<rect x="280" y="2" width="230" height="48" rx="24.0" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<g transform="translate(332.825 15.0) scale(0.9167)">
+<path d="M14 4h6v6" fill="none" stroke="#4F46E5" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 4l-9 9" fill="none" stroke="#4F46E5" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 14v6H4V6h6" fill="none" stroke="#4F46E5" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="410.0" y="31.5" font-family="Inter" font-size="15" font-weight="600" fill="#4F46E5" text-anchor="middle">Outline button</text>
+<rect x="0" y="76" width="109.11999999999998" height="32" rx="16.0" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.2"/>
+<text x="54.55999999999999" y="96.5" font-family="Inter" font-size="13" font-weight="600" fill="#3730A3" text-anchor="middle">Selected chip</text>
+<rect x="119.11999999999998" y="76" width="54.519999999999996" height="32" rx="16.0" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="146.37999999999997" y="96.5" font-family="Inter" font-size="13" font-weight="500" fill="#475569" text-anchor="middle">Chip</text>
+<rect x="183.64" y="76" width="57.769999999999996" height="32" rx="16.0" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="212.52499999999998" y="96.5" font-family="Inter" font-size="13" font-weight="500" fill="#475569" text-anchor="middle">Free</text>
+<rect x="340" y="80" width="44" height="24" rx="12" fill="#4F46E5"/>
+<circle cx="372" cy="92" r="9" fill="#FFFFFF"/>
+<rect x="400" y="80" width="44" height="24" rx="12" fill="#E2E8F0"/>
+<circle cx="412" cy="92" r="9" fill="#FFFFFF"/>
+<g transform="translate(-16 -230)">
+<rect x="16" y="360" width="328" height="72" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="28" y="374" width="44" height="44" rx="12.3" fill="#9333EA"/>
+<text x="50.0" y="402.6" font-family="Inter" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">N</text>
+<text x="84" y="391" font-family="Inter" font-size="15" font-weight="600" fill="#0F172A">Netflix</text>
+<circle cx="88" cy="409.5" r="4" fill="#9333EA"/>
+<text x="97" y="414" font-family="Inter" font-size="12" font-weight="500" fill="#475569">Films</text>
+<text x="133.32" y="414" font-family="Inter" font-size="12" font-weight="600" fill="#B45309">· Renews in 2 days</text>
+<text x="332" y="393" font-family="Inter" font-size="15" font-weight="700" fill="#0F172A" text-anchor="end">$15.49</text>
+<text x="332" y="413" font-family="Inter" font-size="12" font-weight="400" fill="#64748B" text-anchor="end">/ month</text>
+</g>
+<rect x="360" y="131" width="56" height="56" rx="18" fill="#312E81" opacity="0.18"/>
+<rect x="360" y="128" width="56" height="56" rx="18" fill="#4F46E5"/>
+<g transform="translate(376 144) scale(1.0000)">
+<path d="M12 5v14" fill="none" stroke="#FFFFFF" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5 12h14" fill="none" stroke="#FFFFFF" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</svg>

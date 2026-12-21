@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="800" viewBox="0 0 360 800"><title>WF Welcome / Sign in</title>
+<rect x="0" y="0" width="360" height="800" rx="0" fill="#FFFFFF"/>
+<text x="24" y="18" font-family="Inter" font-size="13" font-weight="600" fill="#212121">9:41</text>
+<path d="M300 15l5-6 5 6z" fill="#212121"/>
+<rect x="318" y="8" width="20" height="10" rx="3" fill="none" stroke="#212121" stroke-width="1.2"/>
+<rect x="320" y="10" width="13" height="6" rx="1.5" fill="#212121"/>
+<rect x="339" y="11" width="2" height="4" rx="1" fill="#212121"/>
+<rect x="60" y="110" width="240" height="250" rx="24" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M60 110L300 360M300 110L60 360" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="240" font-family="Inter" font-size="14" font-weight="500" fill="#616161" text-anchor="middle">Illustration</text>
+<text x="180" y="432" font-family="Inter" font-size="32" font-weight="700" fill="#212121" text-anchor="middle">SubTrack</text>
+<text x="180" y="464" font-family="Inter" font-size="15" font-weight="400" fill="#616161" text-anchor="middle">Find every subscription hiding</text>
+<text x="180" y="486" font-family="Inter" font-size="15" font-weight="400" fill="#616161" text-anchor="middle">in your Gmail inbox, in one tap.</text>
+<circle cx="48" cy="528" r="12" fill="#EEEEEE"/>
+<g transform="translate(40 520) scale(0.6667)">
+<path d="M5 12l5 5 9-10" fill="none" stroke="#424242" stroke-width="3.30" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="70" y="533" font-family="Inter" font-size="14" font-weight="500" fill="#212121">Detects subscriptions from receipts</text>
+<circle cx="48" cy="562" r="12" fill="#EEEEEE"/>
+<g transform="translate(40 554) scale(0.6667)">
+<path d="M5 12l5 5 9-10" fill="none" stroke="#424242" stroke-width="3.30" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="70" y="567" font-family="Inter" font-size="14" font-weight="500" fill="#212121">Groups them: films, sports, education…</text>
+<circle cx="48" cy="596" r="12" fill="#EEEEEE"/>
+<g transform="translate(40 588) scale(0.6667)">
+<path d="M5 12l5 5 9-10" fill="none" stroke="#424242" stroke-width="3.30" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="70" y="601" font-family="Inter" font-size="14" font-weight="500" fill="#212121">Reminds you before each renewal</text>
+<rect x="24" y="640" width="312" height="54" rx="27" fill="#616161"/>
+<circle cx="58" cy="667" r="16" fill="#FFFFFF"/>
+<text x="58" y="673" font-family="Inter" font-size="16" font-weight="700" fill="#616161" text-anchor="middle">G</text>
+<text x="190" y="673" font-family="Inter" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Continue with Google</text>
+<text x="180" y="728" font-family="Inter" font-size="14" font-weight="600" fill="#616161" text-anchor="middle">Add subscriptions manually</text>
+<text x="180" y="758" font-family="Inter" font-size="11" font-weight="400" fill="#757575" text-anchor="middle">Emails are processed on your device only.</text>
+<rect x="130" y="784" width="100" height="4" rx="2" fill="#212121" opacity="0.85"/>
+</svg>

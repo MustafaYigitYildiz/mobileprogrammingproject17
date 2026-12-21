@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="800" viewBox="0 0 360 800"><title>Subscription detail</title>
+<rect x="0" y="0" width="360" height="800" rx="0" fill="#F8FAFC"/>
+<text x="24" y="18" font-family="Inter" font-size="13" font-weight="600" fill="#0F172A">9:41</text>
+<path d="M300 15l5-6 5 6z" fill="#0F172A"/>
+<rect x="318" y="8" width="20" height="10" rx="3" fill="none" stroke="#0F172A" stroke-width="1.2"/>
+<rect x="320" y="10" width="13" height="6" rx="1.5" fill="#0F172A"/>
+<rect x="339" y="11" width="2" height="4" rx="1" fill="#0F172A"/>
+<g transform="translate(16 40) scale(1.0000)">
+<path d="M20 12H5" fill="none" stroke="#0F172A" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11 5l-7 7 7 7" fill="none" stroke="#0F172A" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(320 40) scale(1.0000)">
+<path d="M4 20h4L19 9l-4-4L4 16z" fill="none" stroke="#0F172A" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13.5 6.5l4 4" fill="none" stroke="#0F172A" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="144" y="76" width="72" height="72" rx="20.2" fill="#9333EA"/>
+<text x="180.0" y="122.8" font-family="Inter" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle">N</text>
+<text x="180" y="184" font-family="Inter" font-size="24" font-weight="700" fill="#0F172A" text-anchor="middle">Netflix</text>
+<text x="180" y="208" font-family="Inter" font-size="14" font-weight="400" fill="#475569" text-anchor="middle">Standard plan</text>
+<rect x="16" y="228" width="328" height="92" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="36" y="274" font-family="Inter" font-size="32" font-weight="700" fill="#0F172A">$15.49</text>
+<text x="36" y="300" font-family="Inter" font-size="13" font-weight="400" fill="#475569">per month · $185.88 per year</text>
+<rect x="209.00000000000003" y="244" width="118.99999999999997" height="24" rx="12" fill="#FEF3C7"/>
+<text x="268.5" y="260" font-family="Inter" font-size="12" font-weight="600" fill="#B45309" text-anchor="middle">Renews in 2 days</text>
+<rect x="16" y="336" width="328" height="224" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<g transform="translate(32 352) scale(0.9167)">
+<path d="M5 6h14a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1z" fill="none" stroke="#475569" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 10h16" fill="none" stroke="#475569" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 3v5" fill="none" stroke="#475569" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 3v5" fill="none" stroke="#475569" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="68" y="360" font-family="Inter" font-size="12" font-weight="500" fill="#64748B">Next renewal</text>
+<text x="68" y="380" font-family="Inter" font-size="14" font-weight="600" fill="#0F172A">Nov 9, 2026</text>
+<rect x="68" y="391.5" width="260" height="1" rx="0" fill="#E2E8F0"/>
+<g transform="translate(32 408) scale(0.9167)">
+<path d="M3 12V4h8l10 10-8 8z" fill="none" stroke="#475569" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6.3 8.5a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0" fill="none" stroke="#475569" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="68" y="416" font-family="Inter" font-size="12" font-weight="500" fill="#64748B">Category</text>
+<circle cx="72" cy="431.5" r="4" fill="#9333EA"/>
+<text x="82" y="436" font-family="Inter" font-size="14" font-weight="600" fill="#0F172A">Films</text>
+<text x="328" y="426" font-family="Inter" font-size="13" font-weight="600" fill="#4F46E5" text-anchor="end">Change</text>
+<rect x="68" y="447.5" width="260" height="1" rx="0" fill="#E2E8F0"/>
+<g transform="translate(32 464) scale(0.9167)">
+<path d="M5 6h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z" fill="none" stroke="#475569" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 8l9 6 9-6" fill="none" stroke="#475569" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="68" y="472" font-family="Inter" font-size="12" font-weight="500" fill="#64748B">Detected from</text>
+<text x="68" y="492" font-family="Inter" font-size="14" font-weight="600" fill="#0F172A">info@account.netflix.com</text>
+<rect x="68" y="503.5" width="260" height="1" rx="0" fill="#E2E8F0"/>
+<g transform="translate(32 520) scale(0.9167)">
+<path d="M6 3h12v18l-3-2-3 2-3-2-3 2z" fill="none" stroke="#475569" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 8h6" fill="none" stroke="#475569" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 12h6" fill="none" stroke="#475569" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="68" y="528" font-family="Inter" font-size="12" font-weight="500" fill="#64748B">Billing history</text>
+<text x="68" y="548" font-family="Inter" font-size="14" font-weight="600" fill="#0F172A">8 receipts since Mar 2026</text>
+<rect x="16" y="576" width="328" height="60" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<g transform="translate(32 594) scale(0.9167)">
+<path d="M6 17h12l-1.5-2.2V11a4.5 4.5 0 0 0-9 0v3.8z" fill="none" stroke="#475569" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 20h4" fill="none" stroke="#475569" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="68" y="603" font-family="Inter" font-size="14" font-weight="600" fill="#0F172A">Remind me</text>
+<text x="68" y="621" font-family="Inter" font-size="12" font-weight="400" fill="#475569">2 days before renewal</text>
+<rect x="284" y="594" width="44" height="24" rx="12" fill="#4F46E5"/>
+<circle cx="316" cy="606" r="9" fill="#FFFFFF"/>
+<rect x="24" y="656" width="312" height="48" rx="24.0" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<g transform="translate(99.825 669.0) scale(0.9167)">
+<path d="M14 4h6v6" fill="none" stroke="#4F46E5" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 4l-9 9" fill="none" stroke="#4F46E5" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 14v6H4V6h6" fill="none" stroke="#4F46E5" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="195.0" y="685.5" font-family="Inter" font-size="15" font-weight="600" fill="#4F46E5" text-anchor="middle">Open account page</text>
+<text x="180" y="740" font-family="Inter" font-size="15" font-weight="600" fill="#DC2626" text-anchor="middle">Mark as cancelled</text>
+<rect x="130" y="784" width="100" height="4" rx="2" fill="#0F172A" opacity="0.85"/>
+</svg>

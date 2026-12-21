@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="800" viewBox="0 0 360 800"><title>WF Content overlap</title>
+<rect x="0" y="0" width="360" height="800" rx="0" fill="#FFFFFF"/>
+<text x="24" y="18" font-family="Inter" font-size="13" font-weight="600" fill="#212121">9:41</text>
+<path d="M300 15l5-6 5 6z" fill="#212121"/>
+<rect x="318" y="8" width="20" height="10" rx="3" fill="none" stroke="#212121" stroke-width="1.2"/>
+<rect x="320" y="10" width="13" height="6" rx="1.5" fill="#212121"/>
+<rect x="339" y="11" width="2" height="4" rx="1" fill="#212121"/>
+<g transform="translate(16 40) scale(1.0000)">
+<path d="M20 12H5" fill="none" stroke="#212121" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11 5l-7 7 7 7" fill="none" stroke="#212121" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="56" y="59" font-family="Inter" font-size="20" font-weight="600" fill="#212121">Content overlap</text>
+<text x="20" y="100" font-family="Inter" font-size="13" font-weight="400" fill="#616161">Films and series available on more than one</text>
+<text x="20" y="118" font-family="Inter" font-size="13" font-weight="400" fill="#616161">of your services · Region: Türkiye</text>
+<rect x="16" y="134" width="132.39" height="32" rx="16.0" fill="#EEEEEE" stroke="#616161" stroke-width="1.2"/>
+<text x="82.195" y="154.5" font-family="Inter" font-size="13" font-weight="600" fill="#212121" text-anchor="middle">Netflix + Disney+</text>
+<rect x="156.39" y="134" width="115.61999999999998" height="32" rx="16.0" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<text x="214.2" y="154.5" font-family="Inter" font-size="13" font-weight="500" fill="#616161" text-anchor="middle">Netflix + MUBI</text>
+<rect x="280.01" y="134" width="122.11999999999998" height="32" rx="16.0" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<text x="341.07" y="154.5" font-family="Inter" font-size="13" font-weight="500" fill="#616161" text-anchor="middle">Disney+ + MUBI</text>
+<rect x="16" y="182" width="328" height="178" rx="16" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<circle cx="142" cy="262" r="64" fill="#9E9E9E" opacity="0.08"/>
+<circle cx="218" cy="262" r="64" fill="#9E9E9E" opacity="0.08"/>
+<circle cx="142" cy="262" r="64" fill="none" stroke="#9E9E9E" stroke-width="2"/>
+<circle cx="218" cy="262" r="64" fill="none" stroke="#9E9E9E" stroke-width="2"/>
+<text x="112" y="262" font-family="Inter" font-size="16" font-weight="700" fill="#212121" text-anchor="middle">6,412</text>
+<text x="112" y="278" font-family="Inter" font-size="11" font-weight="500" fill="#616161" text-anchor="middle">only</text>
+<text x="180" y="262" font-family="Inter" font-size="20" font-weight="700" fill="#212121" text-anchor="middle">212</text>
+<text x="180" y="279" font-family="Inter" font-size="11" font-weight="600" fill="#212121" text-anchor="middle">on both</text>
+<text x="248" y="262" font-family="Inter" font-size="16" font-weight="700" fill="#212121" text-anchor="middle">1,692</text>
+<text x="248" y="278" font-family="Inter" font-size="11" font-weight="500" fill="#616161" text-anchor="middle">only</text>
+<rect x="28" y="324" width="22" height="22" rx="6.16" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M36 332L42 338M42 332L36 338" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="340" font-family="Inter" font-size="12" font-weight="500" fill="#616161">Netflix · 6,624 titles</text>
+<rect x="310" y="324" width="22" height="22" rx="6.16" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M318 332L324 338M324 332L318 338" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="302" y="340" font-family="Inter" font-size="12" font-weight="500" fill="#616161" text-anchor="end">Disney+ · 1,904</text>
+<rect x="16" y="374" width="328" height="92" rx="16" fill="#EEEEEE" stroke="#9E9E9E" stroke-width="1"/>
+<g transform="translate(30 390) scale(0.9167)">
+<path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" fill="none" stroke="#616161" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 11v6" fill="none" stroke="#616161" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 7.5h.01" fill="none" stroke="#616161" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="62" y="400" font-family="Inter" font-size="14" font-weight="700" fill="#212121">11% of Disney+ is also on Netflix</text>
+<text x="62" y="420" font-family="Inter" font-size="12" font-weight="400" fill="#616161">Low overlap: these services mostly offer</text>
+<text x="62" y="437" font-family="Inter" font-size="12" font-weight="400" fill="#616161">different titles. Check what you watch before</text>
+<text x="62" y="454" font-family="Inter" font-size="12" font-weight="400" fill="#616161">cancelling one ($13.99/mo).</text>
+<text x="20" y="488" font-family="Inter" font-size="12" font-weight="700" fill="#616161" letter-spacing="0.8">AVAILABLE ON BOTH · 212</text>
+<text x="340" y="488" font-family="Inter" font-size="12" font-weight="600" fill="#616161" text-anchor="end">Films · Series</text>
+<rect x="16" y="500" width="328" height="54" rx="14" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<rect x="28" y="507" width="30" height="40" rx="5" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M28 507L58 547M58 507L28 547" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="524" font-family="Inter" font-size="14" font-weight="600" fill="#212121">The Quiet Harbour</text>
+<text x="70" y="542" font-family="Inter" font-size="12" font-weight="400" fill="#616161">2021 · Film · ★ 7.8</text>
+<rect x="286" y="516" width="22" height="22" rx="6.16" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M294 524L300 530M300 524L294 530" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="312" y="516" width="22" height="22" rx="6.16" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M320 524L326 530M326 524L320 530" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="16" y="562" width="328" height="54" rx="14" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<rect x="28" y="569" width="30" height="40" rx="5" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M28 569L58 609M58 569L28 609" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="586" font-family="Inter" font-size="14" font-weight="600" fill="#212121">Northern Lights</text>
+<text x="70" y="604" font-family="Inter" font-size="12" font-weight="400" fill="#616161">2019–2023 · Series · ★ 8.2</text>
+<rect x="286" y="578" width="22" height="22" rx="6.16" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M294 586L300 592M300 586L294 592" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="312" y="578" width="22" height="22" rx="6.16" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M320 586L326 592M326 586L320 592" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="16" y="624" width="328" height="54" rx="14" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1"/>
+<rect x="28" y="631" width="30" height="40" rx="5" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M28 631L58 671M58 631L28 671" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="648" font-family="Inter" font-size="14" font-weight="600" fill="#212121">Paper Planets</text>
+<text x="70" y="666" font-family="Inter" font-size="12" font-weight="400" fill="#616161">2022 · Film · ★ 7.1</text>
+<rect x="286" y="640" width="22" height="22" rx="6.16" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M294 648L300 654M300 648L294 654" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="312" y="640" width="22" height="22" rx="6.16" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1"/>
+<path d="M320 648L326 654M326 648L320 654" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="698" width="312" height="46" rx="23.0" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1.2"/>
+<text x="180.0" y="726.5" font-family="Inter" font-size="15" font-weight="600" fill="#616161" text-anchor="middle">See all 212 titles</text>
+<text x="180" y="768" font-family="Inter" font-size="10" font-weight="400" fill="#757575" text-anchor="middle">Catalogue data: TMDB · Streaming availability: JustWatch</text>
+</svg>

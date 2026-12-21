@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="800" viewBox="0 0 360 800"><title>Category detail</title>
+<rect x="0" y="0" width="360" height="800" rx="0" fill="#F8FAFC"/>
+<rect x="0" y="0" width="360" height="196" rx="0" fill="#9333EA"/>
+<circle cx="320" cy="40" r="90" fill="#FFFFFF" opacity="0.08"/>
+<circle cx="300" cy="170" r="50" fill="#FFFFFF" opacity="0.06"/>
+<text x="24" y="18" font-family="Inter" font-size="13" font-weight="600" fill="#FFFFFF">9:41</text>
+<path d="M300 15l5-6 5 6z" fill="#FFFFFF"/>
+<rect x="318" y="8" width="20" height="10" rx="3" fill="none" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="320" y="10" width="13" height="6" rx="1.5" fill="#FFFFFF"/>
+<rect x="339" y="11" width="2" height="4" rx="1" fill="#FFFFFF"/>
+<g transform="translate(16 40) scale(1.0000)">
+<path d="M20 12H5" fill="none" stroke="#FFFFFF" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11 5l-7 7 7 7" fill="none" stroke="#FFFFFF" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(20 86) scale(1.1667)">
+<path d="M4 5h16v14H4z" fill="none" stroke="#FFFFFF" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 5v14" fill="none" stroke="#FFFFFF" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 5v14" fill="none" stroke="#FFFFFF" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 9h4" fill="none" stroke="#FFFFFF" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 15h4" fill="none" stroke="#FFFFFF" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 9h4" fill="none" stroke="#FFFFFF" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 15h4" fill="none" stroke="#FFFFFF" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="20" y="150" font-family="Inter" font-size="28" font-weight="700" fill="#FFFFFF">Films</text>
+<text x="20" y="176" font-family="Inter" font-size="14" font-weight="500" fill="#FFFFFF" opacity="0.9">3 subscriptions · $38.47 / month</text>
+<rect x="16" y="212" width="328" height="72" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="28" y="226" width="44" height="44" rx="12.3" fill="#9333EA"/>
+<text x="50.0" y="254.6" font-family="Inter" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">N</text>
+<text x="84" y="243" font-family="Inter" font-size="15" font-weight="600" fill="#0F172A">Netflix</text>
+<circle cx="88" cy="261.5" r="4" fill="#9333EA"/>
+<text x="97" y="266" font-family="Inter" font-size="12" font-weight="500" fill="#475569">Films</text>
+<text x="133.32" y="266" font-family="Inter" font-size="12" font-weight="600" fill="#B45309">· Renews in 2 days</text>
+<text x="332" y="245" font-family="Inter" font-size="15" font-weight="700" fill="#0F172A" text-anchor="end">$15.49</text>
+<text x="332" y="265" font-family="Inter" font-size="12" font-weight="400" fill="#64748B" text-anchor="end">/ month</text>
+<rect x="16" y="292" width="328" height="72" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="28" y="306" width="44" height="44" rx="12.3" fill="#9333EA"/>
+<text x="50.0" y="334.6" font-family="Inter" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">D</text>
+<text x="84" y="323" font-family="Inter" font-size="15" font-weight="600" fill="#0F172A">Disney+</text>
+<circle cx="88" cy="341.5" r="4" fill="#9333EA"/>
+<text x="97" y="346" font-family="Inter" font-size="12" font-weight="500" fill="#475569">Films</text>
+<text x="133.32" y="346" font-family="Inter" font-size="12" font-weight="400" fill="#64748B">· Renews Nov 30</text>
+<text x="332" y="325" font-family="Inter" font-size="15" font-weight="700" fill="#0F172A" text-anchor="end">$13.99</text>
+<text x="332" y="345" font-family="Inter" font-size="12" font-weight="400" fill="#64748B" text-anchor="end">/ month</text>
+<rect x="16" y="372" width="328" height="72" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="28" y="386" width="44" height="44" rx="12.3" fill="#9333EA"/>
+<text x="50.0" y="414.6" font-family="Inter" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">M</text>
+<text x="84" y="403" font-family="Inter" font-size="15" font-weight="600" fill="#0F172A">MUBI</text>
+<circle cx="88" cy="421.5" r="4" fill="#9333EA"/>
+<text x="97" y="426" font-family="Inter" font-size="12" font-weight="500" fill="#475569">Films</text>
+<text x="133.32" y="426" font-family="Inter" font-size="12" font-weight="400" fill="#64748B">· Renews Nov 18</text>
+<text x="332" y="405" font-family="Inter" font-size="15" font-weight="700" fill="#0F172A" text-anchor="end">$8.99</text>
+<text x="332" y="425" font-family="Inter" font-size="12" font-weight="400" fill="#64748B" text-anchor="end">/ month</text>
+<text x="20" y="476" font-family="Inter" font-size="12" font-weight="700" fill="#475569" letter-spacing="0.8">UPCOMING RENEWALS</text>
+<rect x="16" y="490" width="328" height="180" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="32" y="502" width="44" height="44" rx="12" fill="#FEF3C7"/>
+<text x="54" y="520" font-family="Inter" font-size="10" font-weight="700" fill="#B45309" text-anchor="middle">NOV</text>
+<text x="54" y="538" font-family="Inter" font-size="16" font-weight="700" fill="#B45309" text-anchor="middle">9</text>
+<text x="92" y="529" font-family="Inter" font-size="15" font-weight="600" fill="#0F172A">Netflix</text>
+<text x="328" y="529" font-family="Inter" font-size="14" font-weight="600" fill="#475569" text-anchor="end">$15.49</text>
+<rect x="92" y="552" width="236" height="1" rx="0" fill="#E2E8F0"/>
+<rect x="32" y="558" width="44" height="44" rx="12" fill="#EEF2FF"/>
+<text x="54" y="576" font-family="Inter" font-size="10" font-weight="700" fill="#3730A3" text-anchor="middle">NOV</text>
+<text x="54" y="594" font-family="Inter" font-size="16" font-weight="700" fill="#3730A3" text-anchor="middle">18</text>
+<text x="92" y="585" font-family="Inter" font-size="15" font-weight="600" fill="#0F172A">MUBI</text>
+<text x="328" y="585" font-family="Inter" font-size="14" font-weight="600" fill="#475569" text-anchor="end">$8.99</text>
+<rect x="92" y="608" width="236" height="1" rx="0" fill="#E2E8F0"/>
+<rect x="32" y="614" width="44" height="44" rx="12" fill="#EEF2FF"/>
+<text x="54" y="632" font-family="Inter" font-size="10" font-weight="700" fill="#3730A3" text-anchor="middle">NOV</text>
+<text x="54" y="650" font-family="Inter" font-size="16" font-weight="700" fill="#3730A3" text-anchor="middle">30</text>
+<text x="92" y="641" font-family="Inter" font-size="15" font-weight="600" fill="#0F172A">Disney+</text>
+<text x="328" y="641" font-family="Inter" font-size="14" font-weight="600" fill="#475569" text-anchor="end">$13.99</text>
+<rect x="24" y="694" width="312" height="48" rx="24.0" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<g transform="translate(76.79999999999997 707.0) scale(0.9167)">
+<path d="M2.5 12a6.5 6.5 0 1 0 13.0 0a6.5 6.5 0 1 0 -13.0 0" fill="none" stroke="#4F46E5" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.5 12a6.5 6.5 0 1 0 13.0 0a6.5 6.5 0 1 0 -13.0 0" fill="none" stroke="#4F46E5" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="195.0" y="723.5" font-family="Inter" font-size="15" font-weight="600" fill="#4F46E5" text-anchor="middle">Compare content overlap</text>
+<rect x="130" y="784" width="100" height="4" rx="2" fill="#0F172A" opacity="0.85"/>
+</svg>
